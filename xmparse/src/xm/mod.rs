@@ -4,6 +4,7 @@ pub mod header;
 pub mod instrument;
 pub mod note;
 pub mod pattern;
+pub mod pitches;
 pub mod sample;
 
 use bstr::ByteSlice;
